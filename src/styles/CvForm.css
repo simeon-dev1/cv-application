@@ -1,0 +1,487 @@
+/* CvForm.css - Mobile First Approach */
+
+/* Base styles (mobile) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f7fa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  line-height: 1.5;
+  padding: 0;
+  margin: 0;
+}
+
+.cv-form-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header - Mobile First */
+.cv-form-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #eef2f6;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 10;
+}
+
+.cv-form-header h1 {
+  font-size: 1.75rem;
+  color: #1a2639;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+/* Back button - Mobile First */
+.back-button {
+  background-color: #f0f2f5;
+  color: #1a2639;
+  border: none;
+  border-radius: 12px;
+  padding: 0.875rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  border: 1px solid #e4e7ec;
+}
+
+.back-button:active {
+  background-color: #e4e7ec;
+  transform: scale(0.98);
+}
+
+/* Form - Mobile First */
+.cv-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  flex: 1;
+}
+
+/* Fieldset - Mobile First */
+.cv-fieldset {
+  border: 1px solid #eef2f6;
+  border-radius: 16px;
+  padding: 1.25rem 1rem;
+  background-color: #fafbfc;
+  width: 100%;
+  margin: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.cv-fieldset legend {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a2639;
+  padding: 0.25rem 0.75rem;
+  background-color: white;
+  border: 1px solid #eef2f6;
+  border-radius: 30px;
+  margin-left: -0.25rem;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 0.5rem);
+}
+
+/* Form Group - Mobile First */
+.form-group {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+/* Label - Mobile First */
+.form-group label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Required field indicator */
+.form-group label:after {
+  content: "*";
+  color: #e53e3e;
+  margin-left: 0.25rem;
+  font-size: 1rem;
+}
+
+/* Input - Mobile First */
+.form-group input {
+  width: 100%;
+  padding: 1rem;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  background-color: white;
+  -webkit-appearance: none;
+  appearance: none;
+  font-family: inherit;
+}
+
+/* Input focus state */
+.form-group input:focus {
+  outline: none;
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1);
+}
+
+/* Input hover state */
+.form-group input:hover {
+  border-color: #cbd5e0;
+}
+
+/* Textarea style input */
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  line-height: 1.6;
+  background-color: #fff;
+  transition: border-color 0.2s ease;
+  resize: vertical;
+  min-height: 120px;
+  max-height: 400px;
+}
+
+.form-group textarea:hover {
+  border-color: #b0b0b0;
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Optional: Style the label to match */
+.form-group label[for="mainJobRes"] {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+/* Placeholder styling */
+.form-group textarea::placeholder {
+  color: #aaa;
+  font-size: 0.95rem;
+}
+/*------*/
+
+
+/* Date input - Mobile First */
+.form-group input[type="date"] {
+  padding: 0.875rem 1rem;
+  color: #2d3748;
+  min-height: 3.25rem;
+}
+
+/* Number input - Mobile First */
+.form-group input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.form-group input[type="number"]::-webkit-outer-spin-button,
+.form-group input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Input placeholder */
+.form-group input::placeholder {
+  color: #a0aec0;
+  font-size: 0.95rem;
+}
+
+/* Invalid input styling */
+.form-group input:invalid:not(:placeholder-shown) {
+  border-color: #fc8181;
+}
+
+.form-group input:invalid:not(:placeholder-shown):focus {
+  box-shadow: 0 0 0 3px rgba(252, 129, 129, 0.1);
+}
+
+/* Valid input styling */
+.form-group input:valid:not(:placeholder-shown) {
+  border-color: #9ae6b4;
+}
+
+/* Tablet Styles (768px and up) */
+@media screen and (min-width: 768px) {
+  .cv-form-container {
+    max-width: 90%;
+    margin: 2rem auto;
+    min-height: auto;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+  }
+
+  .cv-form-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: static;
+    margin-bottom: 2rem;
+  }
+
+  .cv-form-header h1 {
+    font-size: 2.25rem;
+  }
+
+  .back-button {
+    width: auto;
+    padding: 0.75rem 2rem;
+  }
+
+  .back-button:hover {
+    background-color: #e4e7ec;
+  }
+
+  .cv-fieldset {
+    padding: 1.5rem;
+  }
+
+  .cv-fieldset legend {
+    font-size: 1.2rem;
+    padding: 0.35rem 1rem;
+  }
+
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group label {
+    font-size: 1rem;
+  }
+
+  .form-group input {
+    padding: 1rem 1.25rem;
+  }
+}
+
+/* Desktop Styles (1024px and up) */
+@media screen and (min-width: 1024px) {
+  .cv-form-container {
+    max-width: 1000px;
+    padding: 2.5rem;
+  }
+
+  .cv-form {
+    gap: 2rem;
+  }
+
+  .cv-fieldset {
+    padding: 2rem;
+  }
+
+  .form-group {
+    margin-bottom: 1.75rem;
+  }
+
+  /* Two column layout for desktop */
+  .cv-fieldset:not(:first-of-type) .form-group {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .cv-fieldset:not(:first-of-type) .form-group label {
+    margin-bottom: 0;
+    text-align: right;
+  }
+
+  .cv-fieldset:not(:first-of-type) .form-group label:after {
+    display: none;
+  }
+
+  /* Full width for textarea on desktop */
+  .cv-fieldset:not(:first-of-type) .form-group:has(input[type="textarea"]) {
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+  }
+}
+
+/* Large Desktop Styles (1440px and up) */
+@media screen and (min-width: 1440px) {
+  .cv-form-container {
+    max-width: 1200px;
+  }
+
+  .cv-form-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .cv-fieldset legend {
+    font-size: 1.3rem;
+  }
+}
+
+/* Touch-friendly adjustments */
+@media (hover: none) and (pointer: coarse) {
+  .form-group input {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+  
+  .back-button {
+    padding: 1rem;
+  }
+}
+
+/* Animation for form fields */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form-group {
+  animation: slideUp 0.3s ease forwards;
+  animation-fill-mode: both;
+}
+
+/* Stagger animation delays - mobile */
+.form-group:nth-child(1) { animation-delay: 0.1s; }
+.form-group:nth-child(2) { animation-delay: 0.15s; }
+.form-group:nth-child(3) { animation-delay: 0.2s; }
+.form-group:nth-child(4) { animation-delay: 0.25s; }
+.form-group:nth-child(5) { animation-delay: 0.3s; }
+.form-group:nth-child(6) { animation-delay: 0.35s; }
+.form-group:nth-child(7) { animation-delay: 0.4s; }
+.form-group:nth-child(8) { animation-delay: 0.45s; }
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .form-group,
+  .back-button,
+  .form-group input {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .cv-form-container {
+    box-shadow: none;
+    padding: 1rem;
+    max-width: 100%;
+  }
+
+  .back-button {
+    display: none;
+  }
+
+  .form-group input {
+    border: none;
+    border-bottom: 1px solid #000;
+    background: none;
+    padding: 0.5rem 0;
+  }
+
+  .cv-fieldset {
+    border: 1px solid #000;
+    break-inside: avoid;
+  }
+}
+
+/* Fix for overflowing content */
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  max-width: 100%;
+}
+
+/* Ensure text doesn't overflow */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+/* END BUTTONS */
+
+.submit-button, 
+.preview-btn {
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.submit-button:active,
+.preview-btn {
+  background-color: #2c5282;
+  transform: scale(0.98);
+}
+
+@media screen and (min-width: 768px) {
+  .submit-button,
+  .preview-btn {
+    width: auto;
+    padding: 1rem 3rem;
+    margin: 1rem auto 0;
+    display: block;
+  }
+}

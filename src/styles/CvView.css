@@ -1,0 +1,221 @@
+/* CvView.css - COLOR EDITION (RIP grey) */
+
+.cv-view-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #ffffff 0%, #faf9ff 100%);
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(79, 70, 229, 0.25);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  border: 1px solid rgba(99, 102, 241, 0.1);
+}
+
+/* Header with buttons - now with personality */
+.cv-view-container header {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e0e7ff;
+}
+
+.cv-view-container button {
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.3px;
+}
+
+/* HOME button */
+.cv-view-container button:first-of-type {
+  background: #ffffff;
+  color: #4f46e5;
+  border: 1.5px solid #4f46e5;
+}
+
+.cv-view-container button:first-of-type:hover {
+  background: #eef2ff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.2);
+}
+
+/* EDIT button */
+.cv-view-container button:nth-of-type(2) {
+  background: #4f46e5;
+  color: white;
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.3);
+}
+
+.cv-view-container button:nth-of-type(2):hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(79, 70, 229, 0.4);
+}
+
+/* EXPORT button */
+.cv-view-container button:last-of-type {
+  background: #10b981;
+  color: white;
+  box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.3);
+}
+
+.cv-view-container button:last-of-type:hover {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(16, 185, 129, 0.4);
+}
+
+/* Sections - now with life */
+.cv-section {
+  margin-bottom: 2rem;
+  padding: 1.8rem;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f0ff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Colored accent bars per section */
+.cv-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #4f46e5, #8b5cf6);
+}
+
+.cv-section h2 {
+  margin: 0 0 1.2rem 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #1e1b4b, #4f46e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.02em;
+  display: inline-block;
+}
+
+/* Text styling - no more corpses */
+.cv-section p {
+  margin: 0.7rem 0;
+  line-height: 1.7;
+  color: #1f2937;
+  font-size: 1rem;
+}
+
+.cv-section strong {
+  color: #1e1b4b;
+  font-weight: 600;
+  min-width: 120px;
+  display: inline-block;
+  background: #f5f3ff;
+  padding: 0.2rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Responsibilities section - make it pop */
+.cv-section div:has(strong) {
+  margin-top: 1rem;
+  background: #f8f7ff;
+  padding: 1.2rem;
+  border-radius: 12px;
+  border-left: 4px solid #4f46e5;
+}
+
+.cv-section div p {
+  margin: 0.5rem 0 0 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* Duration - add some style */
+.cv-section p:last-of-type {
+  color: #4b5563;
+  font-style: normal;
+  background: #f0f9ff;
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  display: inline-block;
+  margin-top: 0.5rem;
+  border: 1px solid #bae6fd;
+  font-weight: 500;
+}
+
+/* Empty state messages - still friendly */
+.cv-view-container > p {
+  text-align: center;
+  padding: 4rem;
+  background: linear-gradient(135deg, #f5f3ff, #f0f9ff);
+  border-radius: 24px;
+  color: #4f46e5;
+  font-size: 1.2rem;
+  font-weight: 500;
+  border: 2px dashed #c7d2fe;
+}
+
+/* Responsive */
+@media print {
+  .cv-view-container {
+    box-shadow: none;
+    background: white;
+    padding: 0.5in;
+  }
+  
+  .cv-view-container header {
+    display: none;
+  }
+  
+  .cv-section {
+    break-inside: avoid;
+    border-left: none;
+    padding: 1rem 0;
+    box-shadow: none;
+  }
+  
+  .cv-section::before {
+    display: none;
+  }
+  
+  .cv-section h2 {
+    -webkit-text-fill-color: #1e1b4b;
+    background: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .cv-view-container {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+  
+  .cv-view-container header {
+    flex-direction: column;
+  }
+  
+  .cv-section strong {
+    min-width: auto;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  
+  .cv-section p:last-of-type {
+    display: block;
+    text-align: center;
+  }
+}
