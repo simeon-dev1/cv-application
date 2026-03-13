@@ -1,12 +1,11 @@
 import '../styles/CvForm.css';
 import { useState } from 'react';
 
-function CvForm({switchPage, user}) {
-  
+function CvForm({switchPage, user, setUser}) {
 
   function handleChange(e) {
     const { name, value } = e.target;
-    setUser(prev => ({
+    setUser(prev => ({ 
       ...prev,
       [name]: value
     }));
